@@ -1,28 +1,26 @@
-# PlayConsoleApps
+# ShiftApp
 
-A Kotlin-based Android application inspired by Google Play Console and app management workflows.
+ShiftApp is a Kotlin-based Android application designed to help users manage shifts, schedules, and daily work planning in a simple mobile experience.
 
-## What is this app?
+## About the App
 
-This project is an Android app built with Kotlin. It is designed as a Play Console-style application for managing app-related information and presenting a polished mobile experience.
+ShiftApp is a Play Console-style Android app focused on shift management and scheduling. It provides a clean, mobile-friendly interface for tracking work hours, organizing schedules, and helping users stay on top of their daily plans.
 
-The repository already includes a release APK for installation testing:
+## APK Release
 
-- Release name: `testapp`
+The project includes an APK release for testing and installation:
+
+- Release tag: `testapp`
 - APK file: `app-debug.apk`
-- Download URL: https://github.com/ellariina35-jpg/PlayConsoleApps/releases/tag/testapp
-
-## What does it do?
-
-This app is intended to provide a Play Console-inspired interface for exploring app data and managing app-related workflows in a mobile environment.
+- Download: https://github.com/ellariina35-jpg/PlayConsoleApps/releases/tag/testapp
 
 ## Features
 
 - Kotlin Android app development
-- Play Console-inspired app management theme
-- APK release available for testing
-- Android Studio project structure
-- Easy setup for mobile app development
+- Shift and schedule management concept
+- Mobile-friendly interface
+- APK release for testing
+- Easy to expand with more scheduling features
 
 ## Tech Stack
 
@@ -35,7 +33,7 @@ This app is intended to provide a Play Console-inspired interface for exploring 
 
 Before installing or testing the app, make sure you have:
 
-- Android device or emulator
+- An Android device or emulator
 - Android Studio installed
 - JDK 17 or newer
 - Android SDK configured
@@ -45,14 +43,14 @@ Before installing or testing the app, make sure you have:
 1. Open the release page:
    https://github.com/ellariina35-jpg/PlayConsoleApps/releases/tag/testapp
 2. Download `app-debug.apk`.
-3. On your Android device, allow installation from unknown sources if required.
-4. Open the APK file and install it.
+3. On your Android device, allow installation from unknown sources if needed.
+4. Open the APK and install it.
 
-## App Notes
+## Notes
 
-- This is a Kotlin Android app project.
-- The repository currently contains a test APK for release testing.
-- The project can be further expanded with screens, app data models, backend APIs, and additional features.
+- This project is currently a Kotlin Android app with a release APK.
+- The app name is `ShiftApp`.
+- This README can be expanded as more features and screens are added.
 
 ## License
 
@@ -60,7 +58,7 @@ No license has been specified for this project yet.
 
 ## Contributing
 
-Contributions are welcome. If you would like to improve the app or the project structure:
+Contributions are welcome. If you would like to improve the app or project structure:
 
 1. Fork the repository
 2. Create a feature branch
